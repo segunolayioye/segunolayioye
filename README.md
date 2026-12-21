@@ -16,5 +16,5 @@ I maintain two checkout examples that share a Node.js verification server. The b
 ## More Vue projects
 
 - **[Client dashboard](https://github.com/segunolayioye/Business-development-and-client-management)** — Search a client list by name or ID, filter by status and explore a four-step campaign planner.
-- **[Device inventory](https://github.com/segunolayioye/phone-catalog)** — Browse a REST API, inspect device specifications and edit individual records.
-- **[Zendle](https://github.com/segunolayioye/ZendleProj)** — Explore a campus food delivery prototype with a responsive restaurant directory.
+- **[Device inventory](https://github.com/segunolayioye/phone-catalog)** — Browse a REST API, inspect device specifications and edit individual records. [Browse the live inventory](https://phone-catalog-one.vercel.app/).
+- **[Zendle](https://github.com/segunolayioye/ZendleProj)** — Explore a campus food delivery prototype with a responsive restaurant directory. [Try the live prototype](https://zendle-proj.vercel.app/).
